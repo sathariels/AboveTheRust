@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRONHEART</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        canvas {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.87.0/dist/phaser.min.js"></script>
+    <script src="src/scenes/BootScene.js"></script>
+    <script src="src/scenes/MenuScene.js"></script>
+    <script src="src/scenes/CutsceneScene.js"></script>
+    <script src="src/scenes/Floor1Scene.js"></script>
+    <script src="src/scenes/Floor2Scene.js"></script>
+    <script src="src/scenes/Floor3Scene.js"></script>
+    <script src="src/scenes/Floor4Scene.js"></script>
+    <script src="src/scenes/Floor5Scene.js"></script>
+    <script src="src/scenes/EndingScene.js"></script>
+    <script src="src/systems/PuzzleManager.js"></script>
+    <script src="src/systems/PlayerController.js"></script>
+    <script src="src/systems/InteractionManager.js"></script>
+    <script src="src/systems/GlowEffect.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>
